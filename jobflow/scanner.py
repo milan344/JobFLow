@@ -377,6 +377,7 @@ def scan_all_api_boards(
 # needed for accurate scoring). Descriptions are truncated to 5K chars.
 
 LINKEDIN_SEARCH_TERMS = [
+    "New Grad Software Engineer",
     "New Grad ASIC Design Engineer",
     "Entry Level ASIC Verification Engineer",
     "New Grad Physical Design Engineer",
